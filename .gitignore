@@ -1,0 +1,13 @@
+# Roblox Studio local place/model files
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Editors and dependencies
+.vscode/
+node_modules/
